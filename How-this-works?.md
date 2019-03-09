@@ -6,12 +6,13 @@ Accelerometers are sensors that send the acceleration values through 3 axis: x, 
 
 The software I used to analyse the data and get this work done is MATLAB. Through an app in my smartphone, I can get the acceleration data set for a defined time and with a defined frequency. Here is an exemple of raw data from a walk of 6 meters: 
 
-                         ![Raw Data](file:///C:/Users/Mountassir%20Youssef/Desktop/Capture.JPG)
+![](file:///C:/Users/Mountassir%20Youssef/Desktop/app%20dev/Capture.JPG)      
 
+                  
 As you can see, the data is pretty noisy and appear to be difficult to filter. CONTINUE READING.
 
 ##  **3. Harnessing useful data**
 
-In this stade of my work, I used the trapzoidal method to integrate the acceleration. This method is not optimized and have it's own drift that can be challenging to get rid off, because of it's stochastic nature. But I happen to have acceptable results for the methods used.
+In this stade of my work, I used the trapzoidal method to integrate the acceleration. This method is not optimized and have it's own drift that can be challenging to get rid off, because of it's stochastic nature. But I happen to have acceptable results.
 
 
