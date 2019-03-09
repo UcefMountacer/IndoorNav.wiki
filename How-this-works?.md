@@ -6,13 +6,30 @@ Accelerometers are sensors that send the acceleration values through 3 axis: x, 
 
 The software I used to analyse the data and get this work done is MATLAB. Through an app in my smartphone, I can get the acceleration data set for a defined time and with a defined frequency. Here is an exemple of raw data from a walk of 6 meters: 
 
-![kk](file:///C:/Users/Mountassir%20Youssef/Desktop/app%20dev/Capture.JPG)      
 
+![](https://github.com/UcefMountacer/IndoorNav/blob/master/c.JPG)
                   
+_figure1: 6 meters walk. From x(left) to z(right) axis_
+ 
 As you can see, the data is pretty noisy and appear to be difficult to filter. CONTINUE READING.
 
 ##  **3. Harnessing useful data**
 
-In this stade of my work, I used the trapzoidal method to integrate the acceleration. This method is not optimized and have it's own drift that can be challenging to get rid off, because of it's stochastic nature. But I happen to have acceptable results.
+In this stade of my work, I used the trapzoidal method to integrate the acceleration. This method is not optimized and have it's own drift that can be challenging to get rid off. But I happen to have acceptable results.
 
+First thing we need to know the difference between drift and noise. Noise is a fluctuation from the stright baseline of the signal, while Drift is a shift from the stright base line. 
 
+![](http://hplc.chem.shu.edu/NEW/HPLC_Book/Detectors/noise.gif)
+
+Numerical integration methods cause drift to occur. This is general for all method of integration even the sophisticated ones. This drift occur when the integration time increase. The noise however comes from the accelerometer. It is important to know that the frequency of the input of our sensor-which is mouvement-affects the type of noise that we will have. Fast, high frequency mouvements (vibrations) suffer from Gaussian noise. Slow, low frequency motion suffer from drift. Since we are making a system to be used by humans, it's safe enough to considerate that the input of the sensor will be composed from low frequency motion (the human walk) and vibrations (you'll have to expect some vibrations from anywhere even people's sound 🗣️ or stereos 📾).
+
+Now, to harness to useful data the choice I made was to filter high frequency noise from the accelerometer. Meaning that I applied a lowpass 50th order FIR filter on the acceleration data ax, ay & az.
+
+![](https://github.com/UcefMountacer/IndoorNav/blob/master/Capture2.JPG)
+
+_From x(left) to z(right) axis_
+
+I then double integrated the acceleration data to get the displacement in time (see matlab function cumtrapz). The result is a bit messsy due to the drift from the integration. Note also that we have 3 displacements: x, y and z. Likely to what is used in kalman filter but more simpler (when fusing 2 sensors and deciding which info to get at an instant), I gave importance to y-axis which is the nearest to the mouvement direction of a man moving with his smartphone (80%). I gave the last 20% of the information to x and z. 
+
+![](https://github.com/UcefMountacer/IndoorNav/blob/master/Capture.JPG)
+ 
