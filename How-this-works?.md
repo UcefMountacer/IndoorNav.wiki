@@ -6,7 +6,7 @@ Accelerometers are sensors that send the acceleration values through 3 axis: x, 
 
 The software I used to analyse the data and get this work done is MATLAB. Through an app in my smartphone, I can get the acceleration data set for a defined time and with a defined frequency. Here is an exemple of raw data from a walk of 6 meters: 
 
-![](file:///C:/Users/Mountassir%20Youssef/Desktop/app%20dev/Capture.JPG)      
+![,kk](file:///C:/Users/Mountassir%20Youssef/Desktop/app%20dev/Capture.JPG)      
 
                   
 As you can see, the data is pretty noisy and appear to be difficult to filter. CONTINUE READING.
