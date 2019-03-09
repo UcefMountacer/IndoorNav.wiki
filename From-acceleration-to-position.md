@@ -33,9 +33,14 @@ I then double integrated the acceleration data to get the displacement in time (
 
 ![](https://github.com/UcefMountacer/IndoorNav/blob/master/Capture.JPG)
 
-For another example with a distance of 28 meter, the algorithm gave in result 28.0064!
+For another example with a distance of 28 meter, the algorithm gave in result 28.0064. Even that the test was done on stairs!
 
 ![](https://github.com/UcefMountacer/IndoorNav/blob/master/plot.JPG)
 
+##  **4. Choosing filters frequencies**
 
- 
+This is where the task get difficult. The fundamental thing of any filter is it's cutoff frequency. It's essential to know which value to use since making a mistake could leave some of the noise in the result, or worse eliminating some of the useful data leaving us with incomplete one.
+
+For the lowpass freaquency used to filter the noise from the sensor, using a single value for all the test was enough. You may wonder why I talked about a "single value", that's because for the other highpass filter, the cutoff frequency is not the same. It depends on the distance traveled in each test and so it depends on the recording time.
+
+I have found that the frequency tend to have a pseudo-exponential law. It tend to grow fastly when moving in between small distances but in higher distances the difference is small (10^-2). 
