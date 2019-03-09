@@ -33,7 +33,7 @@ I then double integrated the acceleration data to get the displacement in time (
 
 ![](https://github.com/UcefMountacer/IndoorNav/blob/master/Capture.JPG)
 
-For another example with a distance of 28 meter, the algorithm gave in result 28.0064. Even that the test was done on stairs!
+For another example with a distance of 28 meter, the algorithm gave in result 28.0064. Even that the test was done on changing environment that include stairs!
 
 ![](https://github.com/UcefMountacer/IndoorNav/blob/master/plot.JPG)
 
