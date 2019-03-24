@@ -43,4 +43,10 @@ This is where the task get difficult. The fundamental thing of any filter is it'
 
 For the lowpass freaquency used to filter the noise from the sensor, using a single value for all the test was enough. You may wonder why I talked about a "single value", that's because for the other highpass filter, the cutoff frequency is not the same. It depends on the distance traveled in each test and so it depends on the recording time.
 
-I have found that the frequency tend to have a pseudo-exponential law. It tend to grow fastly when moving in between small distances but in higher distances the difference is small (10^-2). 
+I have found that the frequency tend to have a pseudo-exponential law that looks like this one: 
+
+(plot here)
+
+It tend to grow fastly when moving in between small distances but in higher distances the difference is small (10^-2). 
+
+The next step would be to implement this algorithm in an android app.
