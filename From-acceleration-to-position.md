@@ -25,7 +25,7 @@ Numerical integration methods cause drift to occur. This is general for all meth
 
 Now, to harness to useful data the choice I made was to filter high frequency noise from the accelerometer. Meaning that I applied a lowpass 50th order FIR filter on the acceleration data ax, ay & az.
 
-![](https://github.com/UcefMountacer/IndoorNav/blob/master/Capture2.JPG)
+
 
 _From x(left) to z(right) axis_
 
