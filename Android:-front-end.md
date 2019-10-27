@@ -28,4 +28,4 @@ We will get started by viewing the data on textViews in order to check if the se
   
 We get this: 
 
-![](file:///C:/Users/Mountassir%20Youssef/Desktop/indoor%20dev/images/56897067_268520610570643_8435052797086400512_n.jpg)
+![56897067_268520610570643_8435052797086400512_n](https://user-images.githubusercontent.com/47783157/67629029-2eff0000-f870-11e9-80e5-cfb10aff4224.jpg)
