@@ -27,4 +27,5 @@ We will get started by viewing the data on textViews in order to check if the se
     }
   
 We get this: 
+
 ![](file:///C:/Users/Mountassir%20Youssef/Desktop/indoor%20dev/images/56897067_268520610570643_8435052797086400512_n.jpg)
