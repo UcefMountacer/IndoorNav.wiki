@@ -7,7 +7,7 @@ Accelerometers are sensors that send the acceleration values through 3 axis: x, 
 The software I used to analyse the data and get this work done is MATLAB. Through an app in my smartphone, I can get the acceleration data set for a defined time and with a defined frequency. Here is an exemple of raw data from a walk of 6 meters: 
 
 
-![](https://github.com/UcefMountacer/IndoorNav/blob/master/c.JPG)
+![image](https://user-images.githubusercontent.com/47783157/67629005-c44dc480-f86f-11e9-9aa9-0f22b82e5c05.png)
                   
 _figure1: 6 meters walk. From x(left) to z(right) axis_
  
@@ -26,6 +26,7 @@ Numerical integration methods cause drift to occur. This is general for all meth
 Now, to harness to useful data the choice I made was to filter high frequency noise from the accelerometer. Meaning that I applied a lowpass 50th order FIR filter on the acceleration data ax, ay & az.
 
 
+![Capture2](https://user-images.githubusercontent.com/47783157/67629017-fa8b4400-f86f-11e9-97cc-1ea2483aebc5.JPG)
 
 _From x(left) to z(right) axis_
 
@@ -45,7 +46,7 @@ For the lowpass freaquency used to filter the noise from the sensor, using a sin
 
 I have found that the frequency tend to have a pseudo-exponential law that looks like this one: 
 
-(plot here)
+![plot](https://user-images.githubusercontent.com/47783157/67629022-0d057d80-f870-11e9-99bb-1471753094d6.JPG)
 
 It tend to grow fastly when moving in between small distances but in higher distances the difference is small (10^-2). 
 
